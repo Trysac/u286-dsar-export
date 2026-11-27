@@ -1,7 +1,6 @@
 # dsar-export
 
 [![CI](https://github.com/Trysac/u286-dsar-export/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u286-dsar-export/actions/workflows/ci.yml)
-[![PyPI version](https://img.shields.io/pypi/v/trysac-dsar-export.svg)](https://pypi.org/project/trysac-dsar-export/)
 [![Python versions](https://img.shields.io/pypi/pyversions/trysac-dsar-export.svg)](https://pypi.org/project/trysac-dsar-export/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -14,8 +13,10 @@ Assemble a data subject access request (DSAR) export from pluggable data sources
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-dsar-export
+pip install "git+https://github.com/Trysac/u286-dsar-export"
 ```
 
 ## Usage
